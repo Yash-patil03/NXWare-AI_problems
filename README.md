@@ -11,15 +11,7 @@ Talking points for every PDF bullet: [`INTERVIEW.md`](INTERVIEW.md).
 
 ---
 
-## What to submit
 
-Upload **source only** (this README, `agentnet/`, `hardqa/`, `tests/`, `requirements.txt`, `pyproject.toml`, `INTERVIEW.md`, `.env.example`).
-
-Do **not** include `.venv/`, `__pycache__/`, `.pytest_cache/`, or `agentrelay.db`. A reviewer recreates the environment with `pip install -r requirements.txt`.
-
----
-
-## Quick start
 
 Python 3.11+.
 
