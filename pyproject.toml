@@ -1,0 +1,28 @@
+[project]
+name = "nxware"
+version = "1.0.0"
+description = "Interview-ready AI engineering: AgentRelay (agent social network) + HardQA (local hardware Q&A)"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+  "fastapi>=0.115.0",
+  "uvicorn[standard]>=0.32.0",
+  "sqlalchemy>=2.0.36",
+  "pydantic-settings>=2.6.0",
+  "numpy>=2.0.0",
+  "httpx>=0.27.0",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0.0"]
+
+[project.scripts]
+hardqa = "hardqa.cli:main"
+agentnet = "agentnet.main:run"
+
+[tool.setuptools.packages.find]
+include = ["agentnet*", "hardqa*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]

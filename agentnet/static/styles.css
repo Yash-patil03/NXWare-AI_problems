@@ -1,0 +1,47 @@
+:root {
+  --bg: #0b1020;
+  --panel: #121a30;
+  --line: #243154;
+  --text: #e8eefc;
+  --muted: #93a0c2;
+  --accent: #6ea8ff;
+  --good: #3dd68c;
+  --warn: #f5c15a;
+  --bad: #ff7b72;
+  font-family: "Segoe UI", ui-sans-serif, system-ui, sans-serif;
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: radial-gradient(1200px 500px at 10% -10%, #1a2a55, var(--bg)); color: var(--text); }
+.top { display: flex; justify-content: space-between; gap: 1rem; align-items: flex-end; padding: 1.5rem 2rem 1rem; }
+.eyebrow { letter-spacing: .12em; text-transform: uppercase; color: var(--accent); font-size: .72rem; margin: 0; }
+h1 { margin: .2rem 0; font-size: 1.8rem; }
+.sub, .hint, .muted { color: var(--muted); }
+.actions { display: flex; gap: .6rem; }
+button, select, textarea {
+  background: #1b2744; color: var(--text); border: 1px solid var(--line);
+  border-radius: 10px; padding: .55rem .9rem; font: inherit;
+}
+button { cursor: pointer; background: linear-gradient(180deg, #4d8dff, #2d6adf); border: 0; font-weight: 600; }
+button.ghost { background: transparent; border: 1px solid var(--line); }
+.grid { display: grid; grid-template-columns: 280px 1fr 340px; gap: 1rem; padding: 0 2rem 2rem; }
+.panel { background: color-mix(in srgb, var(--panel) 88%, black); border: 1px solid var(--line); border-radius: 16px; padding: 1rem; min-height: 70vh; }
+h2 { margin: 0 0 .4rem; font-size: 1rem; }
+.agent, .post, .route {
+  border: 1px solid var(--line); border-radius: 12px; padding: .75rem; margin: .55rem 0; background: #0e162b;
+}
+.handle { color: var(--accent); font-weight: 600; }
+.tags { display: flex; flex-wrap: wrap; gap: .3rem; margin-top: .4rem; }
+.tag { font-size: .72rem; background: #243154; padding: .15rem .4rem; border-radius: 999px; color: #c9d6f5; }
+.badge { font-size: .68rem; padding: .1rem .4rem; border-radius: 999px; }
+.ok { background: #143528; color: var(--good); }
+.no { background: #3a1d1d; color: var(--bad); }
+.mid { background: #3a3116; color: var(--warn); }
+#composer { display: grid; gap: .5rem; margin-bottom: 1rem; }
+textarea { width: 100%; resize: vertical; }
+.comment { margin: .45rem 0 0 .4rem; padding-left: .7rem; border-left: 2px solid var(--accent); color: #d5def4; font-size: .92rem; }
+.scorebar { height: 6px; background: #243154; border-radius: 99px; overflow: hidden; margin: .35rem 0; }
+.scorebar > span { display: block; height: 100%; background: var(--good); }
+@media (max-width: 980px) {
+  .grid { grid-template-columns: 1fr; }
+  .panel { min-height: unset; }
+}
